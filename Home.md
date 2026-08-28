@@ -4,28 +4,33 @@ Dette prosjektet er et enkelt Python-verktøy som brukes til å ta sikkerhetskop
 
 ## Om prosjektet
 
-Programmet er laget for å gjøre sikkerhetskopiering enklere. Det kan ta backup av filer og mapper og lagre sikkerhetskopien på en valgt plassering.
+Programmet gjør det enklere å ta sikkerhetskopi av filer og mapper. Sikkerhetskopien lagres på en valgt plassering.
 
 ## Funksjoner
 
 Programmet har følgende funksjoner:
 
-* Automatisk komprimering med Python `zipfile`
+- Automatisk komprimering med Python `zipfile`
+- Sikkerhetskopiering av valgte mapper
+- Logging av handlinger til en tekstfil
+
 <img width="347" height="103" alt="OIP (11)" src="https://github.com/user-attachments/assets/82b26ca0-4fa7-4b87-834a-53383fb4badd" />
 
-* Sikkerhetskopiering av valgte mapper
-* Logging av handlinger til en tekstfil
+## Installering
 
-## Dokumentasjon
+### 1. Klon kildekoden fra GitHub
 
-I denne Wiki-en finner du informasjon om hvordan du installerer og bruker programmet.
+Last ned kildekoden fra GitHub og åpne prosjektmappen.
 
-Du finner også et eksempel på hvordan programmet kan startes fra terminalen.
+### 2. Installer nødvendige avhengigheter
+
+Sørg for at Python og nødvendige avhengigheter er installert før programmet kjøres.
+
+### 3. Kjør skriptet fra terminalen
+
+Start skriptet fra terminalen.
 
 ## Eksempel på kjøring
 
 ```bash
 python backup.py --source /data --target /backup
-```
-
-For mer informasjon om Python kan du besøke [[Python.org](https://www.python.org/)]
